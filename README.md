@@ -88,3 +88,12 @@ python -m unittest discover -s tests -v
 ~~~
 
 Las tres pruebas de partida verifican el motivo obligatorio, su normalización y una transición inválida. Se pueden ampliar con los casos de cierre válido y repetición del mismo estado para el trabajo de la primera entrega.
+
+## Ejecución de pruebas automatizadas (pytest)
+
+Con el entorno virtual activo:
+
+~~~bash
+python -m pip install pytest
+pytest -v
+~~~
